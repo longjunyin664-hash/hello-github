@@ -9,3 +9,4 @@
 - 注册 GitHub，建了第一个仓库
 - 学会编辑 README、新建文件、Star、Fork、个人主页
 - 连接了 Gemini、Groq、智谱 GLM 三个免费 AI
+- 2026-12-28 学会了 Issues
